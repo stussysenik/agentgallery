@@ -1,4 +1,24 @@
-# animation library :fire:
+# agentgallery
 
-- i know this turned out very nice, could it be because of the rust for sprites animation?
-- or i prompted it for webgpu or somrthing like that
+Go + Rust/WASM hybrid library of 20 animated terminal components for agentic AI streaming experiences. Rust math kernels (particles, springs, braille, waves) compiled to WASM, executed via wazero, rendered with Bubble Tea.
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+
+## About
+
+🧮 **Math / Science** built with Go.
+
+<!-- 
+  Add a demo GIF here:
+  ![Demo](demo.gif)
+-->
+
+## Run
+
+```bash
+go run .
+```
+
+---
+
+*Built by [@stussysenik](https://github.com/stussysenik)*
